@@ -13,8 +13,7 @@
 
 #### 🔗 Experience
 
-- **LIKELION** | 14th Backend Team Organizer | 2026.03 - Present
-- **LIKELION** | 13th Member | 2025.03 - 2025.12
+- **LIKELION** | 13th (Member), 14th (Backend Organizer), 15th (Backend Lead) | 2025.03 - Present
 - **Kangnam University** | Software Engineering Major, Data Science Minor | 2022.03 - Present
 
 <br>
