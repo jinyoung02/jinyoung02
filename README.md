@@ -3,8 +3,8 @@
 <h2>👨‍💻 Jinyoung Kim</h2>
 
 <p>
-  I enjoy learning through hands-on experiences and solving problems with others.<br>
-  I strive to grow continuously through collaboration and new challenges while building reliable and maintainable services.
+  I enjoy learning through hands-on experience and solving problems with others.<br>
+  I strive to grow continuously through collaboration and new challenges while building reliable services.
 </p>
 
 </div>
@@ -13,7 +13,7 @@
 
 #### 🔗 Experience
 
-- **LIKELION** | 13th (Member), 14th (Backend Organizer), 15th (Backend Lead) | 2025.03 - Present
+- **LIKELION** | 13th (Member), 14th (Backend Organizer) | 2025.03 - Present
 - **Kangnam University** | Software Engineering Major, Data Science Minor | 2022.03 - Present
 
 <br>
